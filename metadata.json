@@ -1,0 +1,6 @@
+{
+  "name": "Content Calendar Builder",
+  "description": "Plan, organize, track, and research social media content across platforms with monthly, weekly, and daily calendars, idea management, templates, live translation, semantic search, and Google Docs & Tasks integration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
